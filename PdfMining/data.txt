@@ -1,0 +1,233 @@
+API: A set of rules that allows different software entities to communicate.
+
+Algorithm: A finite sequence of rigorous instructions to solve a problem.
+
+Bandwidth: The maximum rate of data transfer across a given path.
+
+Binary: A base-2 number system using only zeros and ones.
+
+Cloud Computing: The on-demand availability of computer system resources over the internet.
+
+CPU: The primary component of a computer that performs instructions.
+
+Cryptography: The practice and study of techniques for secure communication.
+
+Database: An organized collection of structured information or data.
+
+Debugging: The process of finding and resolving bugs within computer programs.
+
+Encryption: The process of converting information into a secret code.
+
+Firewall: A network security system that monitors and controls incoming traffic.
+
+Frontend: The part of a website that users interact with directly.
+
+Backend: The server-side of an application that handles logic and database.
+
+GUI: A graphical user interface that allows users to interact with electronic devices.
+
+HTML: The standard markup language for documents designed to be displayed in a web browser.
+
+IP Address: A unique string of characters that identifies each computer using the Internet Protocol.
+
+JavaScript: A high-level, dynamic programming language commonly used in web development.
+
+Kernel: The core part of an operating system that manages hardware.
+
+Linux: An open-source Unix-like operating system kernel.
+
+Machine Learning: A field of AI focused on building systems that learn from data.
+
+Metadata: A set of data that describes and gives information about other data.
+
+Open Source: Software with source code that anyone can inspect, modify, and enhance.
+
+RAM: A form of computer memory that can be read and changed in any order.
+
+Server: A computer program or device that provides a service to another computer.
+
+SQL: A domain-specific language used in programming for managing data in databases.
+
+Science & Nature
+Atom: The smallest unit of ordinary matter that forms a chemical element.
+
+Bacteria: Ubiquitous, one-celled organisms that are both beneficial and harmful.
+
+Black Hole: A region of spacetime where gravity is so strong that nothing can escape.
+
+Cell: The basic structural, functional, and biological unit of all known organisms.
+
+DNA: A molecule that carries genetic instructions in all known living organisms.
+
+Ecosystem: A community of living organisms in conjunction with the nonliving components.
+
+Entropy: A thermodynamic quantity representing the unavailability of a system's energy for work.
+
+Evolution: The change in the heritable characteristics of biological populations over generations.
+
+Fossil: The preserved remains or traces of organisms from a remote past.
+
+Galaxy: A system of millions or billions of stars, together with gas and dust.
+
+Gravity: A natural phenomenon by which all things with mass are brought toward one another.
+
+Inertia: The tendency of objects to keep moving in a straight line at a constant velocity.
+
+Isotope: Variants of a particular chemical element which differ in neutron number.
+
+Jupiter: The largest planet in the Solar System.
+
+Kinetic Energy: The energy that an object possesses due to its motion.
+
+Light Year: A unit of astronomical distance equivalent to the distance that light travels in one year.
+
+Matter: Any substance that has mass and takes up space by having volume.
+
+Molecule: A group of two or more atoms held together by chemical bonds.
+
+Neutron: A subatomic particle with no net electric charge. Found in an atom.
+
+Nucleus: The small, dense region consisting of protons and neutrons at the center of an atom.
+
+Photosynthesis: The process used by plants to convert light energy into chemical energy.
+
+Plasma: One of the four fundamental states of matter, consisting of ionized gas.
+
+Quantum Mechanics: A fundamental theory in physics that provides a description of nature at the scale of atoms.
+
+Relativity: A theory proposed by Albert Einstein regarding space and time.
+
+Tectonics: The large-scale motion of the plates making up Earth's lithosphere.
+
+General Knowledge & Arts
+Architecture: The art and technique of designing and building structures.
+
+Biography: A detailed description of a person's life.
+
+Calligraphy: A visual art related to writing.
+
+Democracy: A system of government by the whole population or all the eligible members.
+
+Economics: The social science that studies the production, distribution, and consumption of goods.
+
+Ethics: The branch of philosophy that involves systematizing and defending concepts of right and wrong.
+
+Fiction: Literature in the form of prose, especially novels, that describes imaginary events.
+
+Geography: The study of places and the relationships between people and their environments.
+
+History: The study of the past as it is described in written documents.
+
+Impressionism: A 19th-century art movement characterized by small, thin, yet visible brush strokes.
+
+Jazz: A music genre that originated in the African-American communities of New Orleans.
+
+Literature: Written works, especially those considered of superior or lasting artistic merit.
+
+Mythology: A collection of myths, especially one belonging to a particular religious or cultural tradition.
+
+Philosophy: The study of the fundamental nature of knowledge, reality, and existence.
+
+Poetry: A form of literature that uses aesthetic and rhythmic qualities of language.
+
+Psychology: The scientific study of the human mind and its functions.
+
+Renaissance: A fervent period of European cultural, artistic, political, and economic rebirth.
+
+Sculpture: The branch of the visual arts that operates in three dimensions.
+
+Sociology: The study of social life, social change, and the social causes of human behavior.
+
+Theology: The critical study of the nature of the divine.
+
+Utopia: An imagined place or state of things in which everything is perfect.
+
+Vocabulary: The body of words used in a particular language.
+
+Zoology: The branch of biology that studies the animal kingdom.
+
+Haiku: A short form of Japanese poetry.
+
+Sonnet: A poetic form which originated in the Italian court.
+
+History & Geography
+Amazon River: The largest river by discharge volume of water in the world.
+
+Antarctica: Earth's southernmost continent, containing the geographic South Pole.
+
+Athens: The capital and largest city of Greece.
+
+Berlin Wall: A guarded concrete barrier that physically and ideologically divided Berlin.
+
+Colosseum: An oval amphitheatre in the centre of the city of Rome.
+
+Everest: Earth's highest mountain above sea level.
+
+Great Wall of China: A series of fortifications built across the historical northern borders of China.
+
+Hiroshima: A modern city on Japan’s Honshu Island, largely destroyed by an atomic bomb in WWII.
+
+Industrial Revolution: The transition to new manufacturing processes in Europe and the US.
+
+Louvre: The world's largest art museum and a historic monument in Paris.
+
+Magna Carta: A royal charter of rights agreed to by King John of England.
+
+Nile: A major north-flowing river in northeastern Africa.
+
+Olympics: Leading international sporting events featuring summer and winter sports.
+
+Pantheon: A former Roman temple, now a Catholic church, in Rome.
+
+Sahara: The largest hot desert in the world.
+
+Silk Road: A network of trade routes connecting the East and West.
+
+Stonehenge: A prehistoric monument in Wiltshire, England.
+
+Taj Mahal: An ivory-white marble mausoleum in India.
+
+Titanic: A British passenger liner that sank in the North Atlantic Ocean.
+
+Versailles: A royal château in the Île-de-France region of France.
+
+Vikings: Seafaring people from Scandinavia who raided and traded across Europe.
+
+World War I: A global war originating in Europe that lasted from 1914 to 1918.
+
+World War II: A global war that lasted from 1939 to 1945.
+
+Yellowstone: The first national park in the world, located in the US.
+
+Ziggurat: A type of massive structure built in ancient Mesopotamia.
+
+Atom: The basic unit of matter. An atom contains a nucleus with a proton and a neutron.
+Nucleus: The central part of an atom that contains the proton and the neutron.
+Proton: A subatomic particle found in the nucleus of an atom.
+Neutron: A neutral particle located in the nucleus of an atom.
+Electron: A tiny particle that orbits the nucleus of an atom.
+Molecule: Two or more atoms bonded together. Every molecule is a building block of matter.
+Matter: Anything that has mass and takes up space. Matter is made of atoms and molecules.
+Energy: The ability to do work or cause change. Energy is required to move matter.
+Gravity: A force that pulls matter toward the center of a planet.
+Physics: The study of matter, energy, and the forces like gravity.
+Quantum Mechanics: A branch of physics that studies the behavior of an atom at a tiny scale.
+Biology: The study of living organisms. Biology relies on chemistry and physics.
+Chemistry: The science of matter and how a molecule interacts with an atom.
+Cell: The basic structural unit of biology. A cell is made of many molecules.
+DNA: A molecule that carries genetic instructions in every living cell.
+Evolution: The process by which biology changes over time through DNA mutations.
+Photosynthesis: How a plant cell turns light energy into food.
+Computer: An electronic device for storing data. A computer uses logic to process information.
+Logic: The reasoning principles used by a computer to execute an algorithm.
+Algorithm: A set of rules followed by a computer to solve a problem using logic.
+Internet: A global network connecting every computer to share data.
+Software: Programs and data used by a computer to run an algorithm.
+Hardware: The physical parts of a computer, made of matter like metal and silicon.
+Artificial Intelligence: Software that allows a computer to simulate human logic.
+Robot: A machine made of hardware that uses artificial intelligence to move through matter.
+Space: The vast area beyond Earth where matter like a planet or a star exists.
+Star: A giant ball of gas that produces energy through nuclear fusion of an atom.
+Planet: A large body of matter that orbits a star.
+Galaxy: A massive system of a star, a planet, and dark matter held by gravity.
+Light: A form of energy that travels through space and allows us to see matter.
